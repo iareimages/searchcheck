@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="trels.css">
+    <style>
+        #profilePicture {
+            margin-bottom: -15px;
+            margin-top: 26px;
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            display: none;
+        }
+
+        .filter-row {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 10px;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .filter-row select,
+        .filter-row input {
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+        }
+
+        .filter-row select {
+            min-width: 200px;
+        }
+
+        .filter-row input {
+            min-width: 250px;
+        }
+
+        .remove-filter-btn {
+            background-color: #ff4444;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            cursor: pointer;
+            font-size: 18px;
+            line-height: 1;
+        }
+
+        .remove-filter-btn:hover {
+            background-color: #cc0000;
+        }
+
+        .add-filter-btn {
+            margin: 10px 0;
+            padding: 8px 16px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .add-filter-btn:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="johnSection" class="susan-container">
+        <h1>Sign in with Google</h1>
+        <button class="lucas-button" id="googleSignInBtn">Sign in with Google</button>
+    </div>
+    <div id="be">
+        <br><br><br><br>
+        <div id="loader" class="loader">
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+        </div>
+    </div>
+    <div id="aliceMessage" class="hidden">Welcome, <span id="jamesDisplay"></span>!</div>
+    <img id="profilePicture" alt="Profile Picture">
+    <div id="hide" class="hide form-container">
+        <center>
+            <div class="search-container">
+                <h2>Information Search</h2>
+                <div id="filtersContainer"></div>
+                <button id="addFilterBtn" class="add-filter-btn">+ Add Filter</button>
+                <button id="che">Search</button>
+            </div>
+        </center>
+        <div class="results-container" id="resultsContainer"></div>
+    </div>
+    <div>
+        <div id="loa" class="loader" style="display: none;">
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+        </div>
+        <div id="imageGallery">
+
+        </div>
+    </div>
+    <script src="bsdedd.js"></script>
+    <script src="asdeddd.js" type="module"></script>
+
+</html>
